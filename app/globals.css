@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-serif: var(--font-serif), Georgia, "Times New Roman", serif;
+
+  /* 参考站配色 */
+  --orange: #f15a24;
+  --orange-deep: #d94a17;
+  --cream: #f3ede2;
+  --cream-2: #ede4d4;
+  --brown: #5a2d16;
+  --brown-2: #3f1f0f;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* 浅色: 饱和橙桌面 */
+.desktop-bg {
+  background: var(--orange);
+}
+
+/* 深色: 深棕桌面 */
+.dark .desktop-bg {
+  background: #2a1408;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(90, 45, 22, 0.35);
+  border-radius: 8px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
